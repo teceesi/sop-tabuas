@@ -1,16 +1,16 @@
 {
  "cur_week": 49,
  "ano": 2026,
- "total_stock": 5108,
- "gerado_em": "01/12/2026 04:45",
+ "total_stock": 5659,
+ "gerado_em": "02/12/2026 12:30",
  "dash_url": "https://teceesi.github.io/sop-tabuas/",
  "grupos": {
   "trevo": {
    "nome": "Trevo",
-   "stock": 0,
-   "sev": "critico",
-   "zerada": true,
-   "first_neg": 49,
+   "stock": 551,
+   "sev": "ok",
+   "zerada": false,
+   "first_neg": null,
    "rompe_label": null,
    "envase_label": "S49 (30/nov)"
   },
