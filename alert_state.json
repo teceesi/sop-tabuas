@@ -1,4 +1,9 @@
 {
+ "capim": {
+  "stock": 240,
+  "first_neg": 50,
+  "zerada": false
+ },
  "sour": {
   "stock": 0,
   "first_neg": 49,
