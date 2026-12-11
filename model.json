@@ -2,7 +2,7 @@
  "cur_week": 50,
  "ano": 2026,
  "total_stock": 4863,
- "gerado_em": "10/12/2026 05:04",
+ "gerado_em": "11/12/2026 07:09",
  "dash_url": "https://teceesi.github.io/sop-tabuas/",
  "grupos": {
   "trevo": {
@@ -21,7 +21,7 @@
    "zerada": false,
    "first_neg": null,
    "rompe_label": null,
-   "envase_label": "S51 (14/dez)"
+   "envase_label": "S50 (07/dez)"
   },
   "estaca": {
    "nome": "Estaca",
@@ -48,7 +48,7 @@
    "zerada": false,
    "first_neg": null,
    "rompe_label": null,
-   "envase_label": "S53 (28/dez)"
+   "envase_label": "S51 (14/dez)"
   },
   "sour": {
    "nome": "Sour",
@@ -57,7 +57,7 @@
    "zerada": true,
    "first_neg": 50,
    "rompe_label": null,
-   "envase_label": "S52 (21/dez)"
+   "envase_label": "S51 (14/dez)"
   },
   "outras": {
    "nome": "Outras",
