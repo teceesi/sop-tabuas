@@ -1,9 +1,4 @@
 {
- "estaca": {
-  "stock": 30,
-  "first_neg": 52,
-  "zerada": false
- },
  "sour": {
   "stock": 0,
   "first_neg": 51,
