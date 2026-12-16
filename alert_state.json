@@ -1,16 +1,6 @@
 {
- "trevo": {
-  "stock": 190,
-  "first_neg": 52,
-  "zerada": false
- },
- "capim": {
-  "stock": 0,
-  "first_neg": 51,
-  "zerada": true
- },
  "estaca": {
-  "stock": 72,
+  "stock": 30,
   "first_neg": 52,
   "zerada": false
  },

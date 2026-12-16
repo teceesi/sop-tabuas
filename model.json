@@ -1,31 +1,31 @@
 {
  "cur_week": 51,
  "ano": 2026,
- "total_stock": 2953,
- "gerado_em": "15/12/2026 11:30",
+ "total_stock": 4254,
+ "gerado_em": "16/12/2026 07:01",
  "dash_url": "https://teceesi.github.io/sop-tabuas/",
  "grupos": {
   "trevo": {
    "nome": "Trevo",
-   "stock": 190,
-   "sev": "critico",
+   "stock": 640,
+   "sev": "ok",
    "zerada": false,
-   "first_neg": 52,
-   "rompe_label": "S52 (21/dez)",
+   "first_neg": null,
+   "rompe_label": null,
    "envase_label": "S51 (14/dez)"
   },
   "capim": {
    "nome": "Capim",
-   "stock": 0,
-   "sev": "critico",
-   "zerada": true,
-   "first_neg": 51,
+   "stock": 990,
+   "sev": "ok",
+   "zerada": false,
+   "first_neg": null,
    "rompe_label": null,
    "envase_label": "S51 (14/dez)"
   },
   "estaca": {
    "nome": "Estaca",
-   "stock": 72,
+   "stock": 30,
    "sev": "critico",
    "zerada": false,
    "first_neg": 52,
@@ -34,7 +34,7 @@
   },
   "NEIPA": {
    "nome": "NEIPA",
-   "stock": 1959,
+   "stock": 1874,
    "sev": "ok",
    "zerada": false,
    "first_neg": null,
@@ -43,7 +43,7 @@
   },
   "escura": {
    "nome": "Escura",
-   "stock": 362,
+   "stock": 350,
    "sev": "ok",
    "zerada": false,
    "first_neg": null,
@@ -57,7 +57,7 @@
    "zerada": true,
    "first_neg": 51,
    "rompe_label": null,
-   "envase_label": "S52 (21/dez)"
+   "envase_label": "S51 (14/dez)"
   },
   "outras": {
    "nome": "Outras",
