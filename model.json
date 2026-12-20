@@ -2,7 +2,7 @@
  "cur_week": 51,
  "ano": 2026,
  "total_stock": 4844,
- "gerado_em": "19/12/2026 18:32",
+ "gerado_em": "20/12/2026 18:33",
  "dash_url": "https://teceesi.github.io/sop-tabuas/",
  "grupos": {
   "trevo": {
@@ -26,10 +26,10 @@
   "estaca": {
    "nome": "Estaca",
    "stock": 30,
-   "sev": "ok",
+   "sev": "atencao",
    "zerada": false,
-   "first_neg": null,
-   "rompe_label": null,
+   "first_neg": 53,
+   "rompe_label": "S53 (28/dez)",
    "envase_label": "S51 (14/dez)"
   },
   "NEIPA": {
