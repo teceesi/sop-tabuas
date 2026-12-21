@@ -1,1 +1,7 @@
-{}
+{
+ "estaca": {
+  "stock": 30,
+  "first_neg": 53,
+  "zerada": false
+ }
+}
